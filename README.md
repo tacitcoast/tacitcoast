@@ -1,4 +1,4 @@
-<h3 align="center">AI/ML QA Engineer · Mentor · Speaker</h3>
+<h3 align="center">AI/ML QA Engineer · Mentor</h3>
 
 <!--
   <img src="https://octodex.github.com/images/pythocat.png" width="25px">
